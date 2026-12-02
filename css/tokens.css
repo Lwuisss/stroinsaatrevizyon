@@ -1,0 +1,54 @@
+:root {
+  /* Zemin */
+  --navy-900: #0F1630;     /* header, en koyu alan */
+  --navy-800: #141C3A;
+  --slate-700: #1B2740;
+  --green-800: #1E3A32;
+  --green-700: #22443A;    /* gradyan bitişi */
+  --green-950: #0C2620;    /* ikon dairesi, derin alan */
+
+  /* Marka vurgu */
+  --gold-500: #F5B800;     /* logo, ikon, çizgi */
+  --gold-400: #FFC933;
+  --orange-500: #F29A3D;   /* başlık vurgusu, rakamlar, telefon */
+  --orange-400: #F7B067;
+
+  /* Metin */
+  --text: #FFFFFF;
+  --text-soft: rgba(255, 255, 255, .72);
+  --text-mute: rgba(255, 255, 255, .48);
+  --paper: #F6F3EC;        /* açık bölümler için sıcak krem */
+
+  /* Yüzey */
+  --glass: rgba(255, 255, 255, .04);
+  --border-gold: rgba(245, 184, 0, .22);
+  --grad-main: linear-gradient(180deg, #141C3A 0%, #1B2B3A 45%, #22443A 100%);
+  --grad-gold: linear-gradient(135deg, #FFC933, #F29A3D);
+
+  /* Tipografi */
+  --ff-display: 'Playfair Display', serif;
+  --ff-body: 'Poppins', sans-serif;
+
+  /* Şekil ve hareket */
+  --radius-lg: 28px;
+  --radius-md: 18px;
+  --radius-sm: 10px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --dur-fast: 0.25s;
+  --dur-base: 0.5s;
+  --dur-slow: 0.9s;
+
+  /* Boşluklar ve düzen */
+  --container-max: 1320px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --section-py: clamp(4.5rem, 8vw, 8.5rem);
+  --header-h: 84px;
+
+  /* Katmanlar */
+  --z-bg: -1;
+  --z-base: 1;
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-preloader: 900;
+  --z-cursor: 950;
+}
